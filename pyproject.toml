@@ -1,0 +1,9 @@
+[project]
+name = "yubi-bond-pricer"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["numpy==2.2.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
