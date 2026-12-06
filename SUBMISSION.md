@@ -1,7 +1,8 @@
 # Problem 1 – High-Precision Bond Pricing Engine
 **Candidate Name:** Tithi Semwal
-**Registration No:** 23BAI10920
+**Institution & Roll Identifier:** VIT University | 23BAI10920
 **GitHub Repository Link:** https://github.com/TithiSemwal/TithiSemwal_23BAI10920_YubiAssignment
+**Target Commit Hash:**
 
 ## 1. Problem Definition
 Price fixed-coupon bonds deterministically and at high throughput from term-sheet conventions: schedule generation, day-counts, accrued interest, clean/dirty price, yield solving, and price sensitivity (duration, convexity, DV01, elasticity).
